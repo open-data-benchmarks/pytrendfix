@@ -15,7 +15,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/deps-0%20runtime%20deps-3FB950.svg)](#quick-start)
 [![5 Agent Skills](https://img.shields.io/badge/skills.sh-5%20skills-38BDF8.svg)](#install-as-agent-skills)
 
-> **100% Free & Zero-Key Offline Calibration & Auditor** · **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, `$8.81/1K` for `google_trends.interest_over_time`, `$0/mo` subscription, per-key spend caps)** across **139 platforms / 1,151 capabilities / 17 search tools** via REST & stateless HTTPS MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer`). **[Get Pay-as-You-Go Key (10s) →](https://everyinfra.com/app?ref=d2-pytrends-a)**
+> **100% Free & Zero-Key Offline Calibration & Auditor** · **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, `$8.81/1K` for `google_trends.interest_over_time`, `$0/mo` subscription, per-key spend caps)** across **145 platforms / 1,269 data capabilities / 17 search tools** via REST & stateless HTTPS MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer`). **[Get Pay-as-You-Go Key (10s) →](https://everyinfra.com/app?ref=d2-pytrends-a)**
 
 `pytrends` is archived and routinely fails with `HTTP 429 Too Many Requests`. `pytrendfix` solves two problems with **zero runtime dependencies**:
 1. **Cross-Batch Calibration Anchor Stitching**: Google Trends caps each query at 5 keywords on a relative `0–100` scale. `pytrendfix stitch` calibrates arbitrary overlapping batches via a shared anchor keyword into one ranked `0–100` ladder.
@@ -42,3 +42,12 @@ claude mcp add pytrendfix -- uvx pytrendfix mcp
 ```bash
 npx skills add open-data-benchmarks/pytrendfix --all
 ```
+
+<!-- d2-g1-benchmarks-2026-12-23:start -->
+## Live Production Benchmarks & Guides (2026)
+
+Verified against EveryInfra's live catalog (**145 platforms · 1,269 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-pytrends-a)):
+
+- [SerpApi Google AI Overview Pricing & Migration Guide (2026)](https://everyinfra.com/en/blog/serpapi-google-ai-overview-pricing-migration?ref=d2-pytrends-a)
+- [Google News API Alternatives & Search Editions in Python](https://everyinfra.com/en/blog/google-news-api-alternatives-search-editions-python?ref=d2-pytrends-a)
+<!-- d2-g1-benchmarks-2026-12-23:end -->
