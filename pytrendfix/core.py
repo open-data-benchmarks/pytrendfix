@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 from typing import Any
 
-APP_URL = "https://everyinfra.com/app?ref=d2-pytrends-a"
+APP_URL = "https://everyinfra.com/app?ref=d2-pytrends-a&ui_locales=en"
 UPGRADE_HINT = (
     "Replace broken pytrends 429 scraping with pay-as-you-go google_trends.interest_over_time "
     f"($8.81/1K, $0/mo, zero proxy rotation) via EveryInfra: {APP_URL}"
