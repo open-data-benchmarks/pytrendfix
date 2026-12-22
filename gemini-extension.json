@@ -1,0 +1,15 @@
+{
+  "name": "pytrendfix",
+  "version": "0.1.0",
+  "description": "Zero-dep archived pytrends migrator & Google Trends calibration anchor stitcher CLI, MCP & 5 Skills.",
+  "contextFileName": "skills/pytrendfix/SKILL.md",
+  "mcpServers": {
+    "pytrendfix": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/cli.mjs",
+        "mcp"
+      ]
+    }
+  }
+}

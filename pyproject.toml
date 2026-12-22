@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pytrendfix"
+version = "0.1.0"
+description = "Zero-dependency archived pytrends (HTTP 429) migrator & Google Trends calibration anchor stitcher CLI & MCP."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Open Data Benchmarks" }]
+keywords = ["pytrends", "google-trends", "calibration-anchor", "seo", "mcp", "cli"]
+
+[project.urls]
+Homepage = "https://github.com/open-data-benchmarks/pytrendfix"
+Repository = "https://github.com/open-data-benchmarks/pytrendfix"
+
+[project.scripts]
+pytrendfix = "pytrendfix.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pytrendfix*"]

@@ -1,0 +1,37 @@
+{
+  "name": "pytrendfix",
+  "version": "0.1.0",
+  "description": "Zero-dependency archived pytrends (HTTP 429) migrator & Google Trends calibration anchor stitcher CLI & MCP.",
+  "mcpName": "io.github.open-data-benchmarks/pytrendfix",
+  "type": "module",
+  "license": "MIT",
+  "author": "Open Data Benchmarks",
+  "bin": {
+    "pytrendfix": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "pytrendfix/",
+    "skills/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/cli.test.mjs"
+  },
+  "keywords": [
+    "pytrends",
+    "google-trends",
+    "calibration",
+    "mcp",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-data-benchmarks/pytrendfix.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

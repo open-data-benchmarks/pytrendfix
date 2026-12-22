@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.open-data-benchmarks/pytrendfix",
+  "description": "Zero-dep archived pytrends migrator & Google Trends cross-batch calibration anchor CLI & MCP.",
+  "repository": {
+    "url": "https://github.com/open-data-benchmarks/pytrendfix",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "pytrendfix",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
