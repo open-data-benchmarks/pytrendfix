@@ -1,6 +1,19 @@
+# pytrendfix
+
+[![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![Zero Deps](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start) [![5 Skills](https://img.shields.io/badge/skills.sh-5_skills-2EA043.svg)](#install-as-agent-skills) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+
+<!-- d2-top15-funnel-v2 -->
+**Pain → Fix:** `Archived pytrends HTTP 429 Too Many Requests & 5-keyword batch limit` → **Audit repos & stitch calibrated anchor batches free locally, or call live `google_trends.interest_over_time` (`156` platforms / `1,595` capabilities + `17` AI search tools)**.
+
+```bash
+uvx pytrendfix calibrate --demo
+export EVERYINFRA_API_KEY="ei_live_paste_key"
+curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"google_trends","action":"interest_over_time","params":{"keywords":["ai agents","mcp server"]}}'
+```
+
+> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-pytrends-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-pytrends-a&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, `422` & empty sync results `$0`). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
 <!-- mcp-name: io.github.open-data-benchmarks/pytrendfix -->
 
-> **Instant No-Signup Key (`$10` USD):** **[`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-pytrends-b1)** (shown right after payment, zero signup; agents read [`auth.md`](https://everyinfra.com/auth.md)) · **156 platforms / 1,595 endpoints + 17 AI search tools** (`$0/mo`, `422` & empty sync results `$0`).
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/pytrendfix/main/assets/banner-dark.png" />
@@ -8,20 +21,6 @@
     <img alt="pytrendfix — Archived pytrends Migrator & Calibration Anchor Stitcher" src="https://raw.githubusercontent.com/open-data-benchmarks/pytrendfix/main/assets/banner-light.png" width="100%" />
   </picture>
 </p>
-
-# `pytrendfix` — Archived `pytrends` Migrator & Google Trends Calibration Anchor Stitcher (CLI · MCP · 5 Skills)
-
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Zero Dependencies](https://img.shields.io/badge/deps-0%20runtime%20deps-3FB950.svg)](#quick-start)
-[![5 Agent Skills](https://img.shields.io/badge/skills.sh-5%20skills-38BDF8.svg)](#install-as-agent-skills)
-
-> **100% Free & Zero-Key Offline Calibration & Auditor** · **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, `$8.81/1K` for `google_trends.interest_over_time`, `$0/mo` subscription, per-key spend caps)** across **156 platforms / 1,595 data capabilities / 17 search tools** via REST & stateless HTTPS MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer`). **[Get Pay-as-You-Go Key (10s) →](https://everyinfra.com/app?ref=d2-pytrends-a&ui_locales=en)**
-
-`pytrends` is archived and routinely fails with `HTTP 429 Too Many Requests`. `pytrendfix` solves two problems with **zero runtime dependencies**:
-1. **Cross-Batch Calibration Anchor Stitching**: Google Trends caps each query at 5 keywords on a relative `0–100` scale. `pytrendfix stitch` calibrates arbitrary overlapping batches via a shared anchor keyword into one ranked `0–100` ladder.
-2. **Codebase `pytrends` Audit & Drop-In Migration**: Scan repos for `TrendReq` / `build_payload` / `interest_over_time` and generate working `google_trends.interest_over_time` snippets with zero proxy rotation.
 
 ## Quick Start
 
