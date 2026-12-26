@@ -18,8 +18,8 @@ class TestPyTrendFix(unittest.TestCase):
             self.assertEqual(p.returncode, 2)
             d = json.loads(p.stdout)
             self.assertGreaterEqual(d["hits_count"], 2)
-            self.assertIn("everyinfra.com/app?ref=d2-pytrends-a", d["meta"]["upgrade_hint"])
-            self.assertIn("everyinfra.com/app?ref=d2-pytrends-a", p.stderr)
+            self.assertIn("everyinfra.com/en/docs?ref=d2-pytrend-docs-1227", d["meta"]["upgrade_hint"])
+            self.assertIn("everyinfra.com/en/docs?ref=d2-pytrend-docs-1227", p.stderr)
 
     def test_mcp_rpc(self):
         inp = "\n".join([
