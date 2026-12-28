@@ -3,7 +3,7 @@
 [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![Zero Deps](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start) [![5 Skills](https://img.shields.io/badge/skills.sh-5_skills-2EA043.svg)](#install-as-agent-skills) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `Archived pytrends HTTP 429 Too Many Requests & 5-keyword batch limit` → **Audit repos & stitch calibrated anchor batches free locally, or call live `google_trends.interest_over_time` (`176` platforms / `1,820` capabilities + `17` AI search tools)**.
+**Pain → Fix:** `Archived pytrends HTTP 429 Too Many Requests & 5-keyword batch limit` → **Audit repos & stitch calibrated anchor batches free locally, or call live `google_trends.interest_over_time` (`176` platforms / `1,826` capabilities + `17` AI search tools)**.
 
 ```bash
 uvx pytrendfix calibrate --demo
@@ -47,7 +47,7 @@ npx skills add open-data-benchmarks/pytrendfix --all
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**176 platforms / 1,820 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/docs?ref=d2-pytrend-docs-1227)):
+Verified against EveryInfra's live catalog (**176 platforms / 1,826 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/docs?ref=d2-pytrend-docs-1227)):
 
 - [SerpApi Google AI Overview Pricing & Migration Guide (2026)](https://everyinfra.com/en/blog/serpapi-google-ai-overview-pricing-migration?ref=d2-pytrends-a)
 - [Google News API Alternatives & Search Editions in Python](https://everyinfra.com/en/blog/google-news-api-alternatives-search-editions-python?ref=d2-pytrends-a)
