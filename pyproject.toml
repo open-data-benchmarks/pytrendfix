@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pytrendfix"
-version = "0.1.1"
+version = "0.1.2"
 description = "Zero-dependency archived pytrends (HTTP 429) migrator & Google Trends calibration anchor stitcher CLI & MCP."
 readme = "README.md"
 license = "MIT"

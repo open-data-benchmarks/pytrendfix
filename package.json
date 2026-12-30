@@ -1,6 +1,6 @@
 {
   "name": "pytrendfix",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Zero-dependency archived pytrends (HTTP 429) migrator & Google Trends calibration anchor stitcher CLI & MCP.",
   "mcpName": "io.github.open-data-benchmarks/pytrendfix",
   "type": "module",
